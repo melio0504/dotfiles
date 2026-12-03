@@ -35,4 +35,7 @@ export PATH="$PATH:$HOME/flutter/bin"
 export PATH="$PATH:/opt/yt-dlp"
 
 # opencode
-export PATH=/home/melio/.opencode/bin:$PATH
+export PATH="/home/melio/.opencode/bin:$PATH"
+
+# agy
+export PATH="/home/melio/.local/bin:$PATH"
