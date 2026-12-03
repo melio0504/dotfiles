@@ -39,3 +39,6 @@ export PATH="/home/melio/.opencode/bin:$PATH"
 
 # agy
 export PATH="/home/melio/.local/bin:$PATH"
+
+# laravel
+. "$HOME/.config/laravel-cli/env.sh"
