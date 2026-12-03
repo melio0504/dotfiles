@@ -2,7 +2,7 @@
 
 This repository contains my personal configuration files used for my programming environment. I like keeping things minimal but functional, so everything here is tuned for comfort, efficiency, and just enough personality to keep me sane.
 
-![Setup](/desktop-snapshot/2026/11-30-26.png)
+![Setup](/desktop-snapshot/2026/12-03-26.png)
 
 ## ThinkPad
 
