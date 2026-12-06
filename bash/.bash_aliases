@@ -15,3 +15,10 @@ alias ll="eza -lTa --icons --color=never --level=2"
 
 # all aboard the train choo choo
 alias lt="eza -laT --icons --color=never"
+
+# fastfetch
+alias ff="fastfetch"
+
+# neovim
+alias n="nvim"
+alias nn="nvim ."
