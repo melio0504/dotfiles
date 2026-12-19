@@ -17,3 +17,7 @@ For my desktop environment, I just use GNOME. I really like its workflow, especi
 ## Kitty
 
 Kitty is my terminal emulator of choice. What I like about it is how simple and straightforward the configuration is. My setup is intentionally minimal: no title bar, a completely black background, and no transparency. I basically want my terminal to feel like one giant fullscreen terminal whenever I’m using it. Another thing I really enjoy is its tab and pane workflow. Creating new tabs, splitting the terminal into panes, and keeping everything organized feels intuitive without requiring a complicated setup. Combined with its simple configuration file and keyboard shortcuts, it gives me pretty much everything I want from a terminal emulator without getting in my way.
+
+## Tmux
+
+I use Tmux mainly for its persistent terminal sessions. There have been plenty of times when I wanted my terminal sessions to be saved, and Tmux makes those situations much less frustrating. I can simply reopen my terminal, reattach to my session, and pick up right where I left off. I also use a Tmux plugin that allows me to restore my sessions, including their window and pane layouts, even after rebooting my machine. While it doesn’t preserve my previous command output or running processes, that’s perfectly fine for me. Having my terminal workspace restored without having to manually set everything up again is already a huge W for me.
