@@ -1,3 +1,5 @@
 [tools]
-node = "24"
-ruby = "3"
+dotnet = "latest"
+go = "latest"
+node = "26"
+ruby = "4"
